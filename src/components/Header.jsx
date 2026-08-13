@@ -26,8 +26,14 @@ const Header = (props = {}) => {
         };
 
         window.addEventListener('resize', handleResize);
-        return () => window.removeEventListener('resize', handleResize);
-    }, []);
+
+        document.body.style.overflow = isMenuOpen ? 'hidden' : '';
+
+        return () => {
+            window.removeEventListener('resize', handleResize);
+            document.body.style.overflow = '';
+        };
+    }, [isMenuOpen]);
 
     const handleLoginAndClose = (name) => {
         handleLogin(name);

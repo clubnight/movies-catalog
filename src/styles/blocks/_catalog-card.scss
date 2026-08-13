@@ -74,6 +74,15 @@
         visibility: hidden;
         transform: translateY(rem(10));
         transition: opacity var(--transition-duration) ease, transform var(--transition-duration) ease, visibility var(--transition-duration) ease;
+
+        @include tablet-sm-below {
+            position: static;
+            padding: 0;
+            background: none;
+            opacity: 1;
+            visibility: visible;
+            transform: none;
+        }
     }
 
     &__description {
@@ -88,6 +97,10 @@
         line-clamp: 3;
         -webkit-box-orient: vertical;
         overflow: hidden;
+
+        @include tablet-sm-below {
+            display: none;
+        }
     }
 
     &__details-button {
@@ -101,6 +114,12 @@
 
         @include hover {
             background-color: var(--color-pagination-active);
+        }
+
+        @include tablet-sm-below {
+            display: block;
+            width: 100%;
+            text-align: center;
         }
     }
 

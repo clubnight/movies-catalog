@@ -1,16 +1,29 @@
-# React + Vite
+# Movies Catalog 🎬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Современный веб-каталог фильмов, разработанный с использованием React, Vite и TMDB API. Проект позволяет просматривать популярные фильмы, искать по названию, фильтровать по жанрам и годам, а также сохранять понравившиеся фильмы в избранное.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Демонстрация
 
-## React Compiler
+Проект опубликован и доступен по адресу:  
+👉 **[https://clubnight.github.io/movies-catalog/](https://clubnight.github.io/movies-catalog/)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Функциональность
 
-## Expanding the ESLint configuration
+- 🔍 **Поиск и фильтрация:** быстрое проведение поиска по названию, сортировка по жанрам, дате выхода и рейтингу.
+- ❤️ **Избранное:** добавление фильмов в список избранного с сохранением состояния в `localStorage`.
+- 📱 **Адаптивный UX:** верстка и интерактивные элементы оптимизированы как для десктопных браузеров, так и для сенсорных экранов (Touch Devices).
+- 🎨 **Кастомный дизайн:** стилизация на SCSS с использованием CSS-переменных, методологии BEM и анимаций.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Технологический стек
+
+- **Core:** React 18, Vite
+- **Routing:** React Router v6 (`createBrowserRouter`)
+- **API:** The Movie Database (TMDB) API
+- **Icons:** Lucide React
+- **Styling:** SCSS / Sass (модульная структура, mixins, fluid typography)
+- **Deployment:** GitHub Pages (`gh-pages`)
