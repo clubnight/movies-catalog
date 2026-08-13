@@ -8,7 +8,9 @@ const router = createBrowserRouter([
     path: '/*',
     element: <App />
   }
-])
+],
+  { basename: '/movies-catalog' }
+)
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
