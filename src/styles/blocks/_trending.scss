@@ -1,0 +1,40 @@
+@use '../helpers' as *;
+
+.trending {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: rem(40);
+
+    &__title {
+        font-weight: 700;
+        margin-bottom: rem(25);
+    }
+
+    &__inner {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+    }
+
+    &__pagination {
+        display: flex;
+        justify-content: center;
+        gap: rem(8);
+        margin-top: rem(20);
+
+        .swiper-pagination-bullet {
+            @include square(rem(7));
+
+            background-color: var(--color-pagination-bg);
+            border-radius: rem(10);
+            opacity: 1;
+            transition: all var(--transition-duration) ease;
+            cursor: pointer;
+
+            &-active {
+                width: rem(32);
+                background-color: var(--color-pagination-active);
+            }
+        }
+    }
+}

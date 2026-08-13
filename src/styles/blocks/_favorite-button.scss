@@ -1,0 +1,10 @@
+@use '../helpers' as *;
+
+.favorite-button {
+    position: absolute;
+    z-index: 11;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}

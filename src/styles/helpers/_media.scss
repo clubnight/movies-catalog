@@ -1,0 +1,37 @@
+@use 'functions' as *;
+
+$desktop: 1440;
+$laptop: 1280;
+$tablet: 1024;
+$tablet-sm: 768;
+$mobile: 576;
+
+@mixin desktop-below {
+    @media (width <= rem($desktop)) {
+        @content;
+    }
+}
+
+@mixin laptop-below {
+    @media (width <= rem($laptop)) {
+        @content;
+    }
+}
+
+@mixin tablet-below {
+    @media (width <= rem($tablet)) {
+        @content;
+    }
+}
+
+@mixin tablet-sm-below {
+    @media (width <= rem($tablet-sm)) {
+        @content;
+    }
+}
+
+@mixin mobile-below {
+    @media (width <= rem($mobile)) {
+        @content;
+    }
+}

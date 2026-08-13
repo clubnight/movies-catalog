@@ -1,0 +1,12 @@
+@use '../helpers' as *;
+
+.favorite-icon {
+    transition: transform var(--transition-duration) ease, color var(--transition-duration) ease;
+    color: var(--color-text-muted);
+
+    &--active {
+        color: var(--color-pagination-active);
+        fill: var(--color-pagination-active);
+        stroke: var(--color-pagination-active);
+    }
+}

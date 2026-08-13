@@ -1,0 +1,41 @@
+@use '../helpers' as *;
+
+.auth-modal {
+    border: none;
+    border-radius: var(--border-radius);
+    padding: rem(30);
+    background-color: var(--color-bg-element);
+    max-width: rem(325);
+    width: 100%;
+    position: relative;
+
+    &__backdrop {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        position: fixed;
+        inset: 0;
+
+        background-color: rgba(0, 0, 0, 0.6);
+        z-index: 1000;
+    }
+
+    &__close {
+        position: absolute;
+        top: rem(10);
+        right: rem(12);
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        color: var(--color-text-muted);
+
+        @include hover {
+            color: var(--color-pagination-active);
+        }
+
+        &:active {
+            scale: 1.1;
+        }
+    }
+}

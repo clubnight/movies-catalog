@@ -1,0 +1,31 @@
+@use 'helpers' as *;
+
+:root {
+    --color-bg-main: #1d2121;
+    --color-bg-element: #272c2c;
+    --color-bg-footer: #181818;
+
+    --color-rating: #ffb800;
+    --color-pagination-active: #00c875;
+    --color-pagination-bg: #333636;
+
+    --color-text-main: #ffffff;
+    --color-text-muted: #8a9494;
+
+    --color-border: #2d3535;
+
+    --font-family-base: 'PlusJakartaSans', sans-serif;
+
+    --border: #{rem(1)} solid var(--color-border);
+    --border-radius: #{rem(15)};
+
+    --gap: #{rem(15)};
+
+    --card-padding: #{rem(6)};
+
+    --box-shadow: 0 rem(4) rem(4) -rem(-4) rgba(12, 12, 13, 0.05), 0 rem(16) rem(32) rem(-4) rgba(12, 12, 13, 0.1);
+
+    --input-height: #{rem(40)};
+
+    --transition-duration: 0.2s;
+}

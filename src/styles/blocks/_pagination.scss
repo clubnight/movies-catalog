@@ -1,0 +1,70 @@
+@use '../helpers' as *;
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--gap);
+    margin-top: rem(40);
+
+    @include tablet-sm-below {
+        gap: rem(8);
+    }
+
+    &__dots {
+        padding-inline: rem(6);
+        color: var(--color-text-muted);
+        user-select: none;
+    }
+
+    &__list {
+        display: flex;
+        align-items: center;
+        gap: rem(8);
+
+        @include tablet-sm-below {
+            gap: rem(4);
+        }
+    }
+
+    &__button {
+        padding: rem(8) rem(16);
+        border: none;
+        border-radius: rem(8);
+
+        background-color: rgba(255, 255, 255, 0.1);
+        color: var(--color-text-main);
+        font-size: rem(14);
+        font-weight: 400;
+
+        @include hover {
+            background-color: var(--color-pagination-active);
+        }
+
+        &:active {
+            transform: scale(0.96);
+        }
+
+        &--active {
+            background-color: var(--color-pagination-active);
+            cursor: default;
+        }
+
+        &:disabled:not(.pagination__button--active) {
+            opacity: 0.5;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        @include tablet-sm-below {
+            padding: rem(8) rem(12);
+            font-size: rem(13);
+        }
+    }
+
+    &__button-text {
+        @include tablet-sm-below {
+            display: none;
+        }
+    }
+}

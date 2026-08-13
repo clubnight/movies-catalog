@@ -1,0 +1,24 @@
+@use 'normalize';
+@use 'utils';
+@use 'globals';
+@use 'variables';
+
+@use 'blocks/header';
+@use 'blocks/authorization';
+@use 'blocks/trending';
+@use 'blocks/card';
+@use 'blocks/actor-card';
+@use 'blocks/similar-card';
+@use 'blocks/modal';
+@use 'blocks/auth-modal';
+@use 'blocks/movie';
+@use 'blocks/star-icon';
+@use 'blocks/favorite-button';
+@use 'blocks/favorite-icon';
+@use 'blocks/error-message';
+@use 'blocks/rating';
+@use 'blocks/filter';
+@use 'blocks/_catalog';
+@use 'blocks/catalog-card';
+@use 'blocks/pagination';
+@use 'blocks/footer';

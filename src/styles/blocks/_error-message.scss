@@ -1,0 +1,7 @@
+@use '../helpers' as *;
+
+.error-message {
+    color: red;
+    font-weight: 400;
+    padding-bottom: rem(10);
+}

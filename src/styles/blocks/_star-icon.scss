@@ -1,0 +1,7 @@
+@use '../helpers' as *;
+
+.star-icon {
+    fill: var(--color-rating);
+    stroke: var(--color-rating);
+    margin-right: rem(10);
+}

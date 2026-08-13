@@ -1,0 +1,277 @@
+@use '../helpers' as *;
+
+.header {
+
+    &__wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: rem(20);
+        margin-block: rem(15) rem(40);
+        font-weight: 600;
+
+        @include tablet-below {
+            flex-wrap: wrap;
+            row-gap: rem(15);
+            margin-block: rem(15) rem(25);
+        }
+    }
+
+    &__brand {
+        flex-shrink: 0;
+    }
+
+    &__form {
+        flex: 1 1 auto;
+        max-width: rem(550);
+        min-width: rem(220);
+
+        @include tablet-below {
+            order: 3;
+            flex: 1 1 100%;
+            max-width: 100%;
+            min-width: 0;
+        }
+    }
+
+    &__brand,
+    &__navigation {
+        display: flex;
+        align-items: center;
+        gap: var(--gap);
+    }
+
+    &__navigation {
+
+        @include tablet-sm-below {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: rem(280);
+            height: 100vh;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: rem(60) rem(20);
+            background-color: var(--color-bg-element);
+            box-shadow: var(--box-shadow);
+            transition: right var(--transition-duration) ease;
+            z-index: 10;
+
+            &--open {
+                right: 0;
+            }
+        }
+    }
+
+    &__user-name {
+
+        @include tablet-sm-below {
+            display: none;
+        }
+    }
+
+    &__user-menu {
+        display: flex;
+        align-items: center;
+        gap: calc(var(--gap) * 2);
+        flex-shrink: 0;
+
+        @include tablet-below {
+            gap: rem(35);
+        }
+
+        @include tablet-sm-below {
+            gap: rem(20);
+        }
+    }
+
+    &__title {
+        text-transform: uppercase;
+        font-weight: inherit;
+    }
+
+    &__search-wrapper {
+        position: relative;
+        display: flex;
+        align-items: center;
+        width: 100%;
+    }
+
+    &__input {
+        width: 100%;
+        padding-inline: rem(15) rem(75);
+        outline: none;
+        border: none;
+        height: rem(35);
+        border-radius: var(--gap);
+        background-color: var(--color-bg-element);
+        color: inherit;
+        font-weight: 400;
+        box-shadow: var(--box-shadow);
+
+        &::-webkit-search-decoration,
+        &::-webkit-search-cancel-button,
+        &::-webkit-search-results-button,
+        &::-webkit-search-results-decoration {
+            -webkit-appearance: none;
+            appearance: none;
+        }
+    }
+
+    &__search-button,
+    &__close-button {
+        position: absolute;
+        top: rem(10);
+        right: rem(10);
+        background: transparent;
+        border: none;
+        outline: none;
+        padding: 0;
+    }
+
+    &__search-button {
+        right: rem(15);
+    }
+
+    &__close-button {
+        right: rem(50);
+    }
+
+    &__search-icon,
+    &__close-icon {
+        stroke: var(--color-text-muted);
+        transition: stroke var(--transition-duration) ease;
+    }
+
+    &__link {
+        position: relative;
+        transition: color var(--transition-duration) ease;
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: rem(-5);
+            left: 0;
+            width: 100%;
+            height: rem(3);
+            border-radius: rem(4);
+            background-color: var(--color-pagination-active);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform var(--transition-duration) ease;
+        }
+
+        @include hover {
+            color: var(--color-pagination-active);
+
+            &::after {
+                transform: scaleX(1);
+            }
+        }
+    }
+
+    &__profile {
+        display: flex;
+        align-items: center;
+        column-gap: rem(10);
+    }
+
+    &__button-authorization,
+    &__button-exit {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: transparent;
+        border: none;
+        padding: rem(6);
+        white-space: nowrap;
+        color: inherit;
+
+        svg {
+            width: rem(18);
+            height: rem(18);
+            stroke: currentColor;
+            flex-shrink: 0;
+            transition: transform var(--transition-duration) ease;
+        }
+
+        @include hover {
+            background-color: var(--color-pagination-active);
+        }
+
+        &:active {
+            transform: scale(0.98);
+        }
+
+        @include tablet-sm-below {
+            padding: rem(8);
+
+            svg {
+                width: rem(22);
+                height: rem(22);
+            }
+        }
+    }
+
+    &__button-authorization {
+
+        &:disabled {
+            opacity: 0.5;
+            cursor: default;
+            pointer-events: none;
+        }
+    }
+
+    &__burger-button {
+        display: none;
+
+        @include tablet-sm-below {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: rem(5);
+            position: relative;
+            z-index: 11;
+            color: inherit;
+
+            svg {
+                width: rem(28);
+                height: rem(28);
+            }
+        }
+
+        &:active {
+            scale: 1.1;
+        }
+    }
+
+    &__mobile-user-name {
+        display: none;
+
+        @include tablet-sm-below {
+            display: block;
+            font-weight: 700;
+            font-size: rem(18);
+            margin-bottom: rem(20);
+            padding-bottom: rem(10);
+            border-bottom: rem(1) solid var(--color-border);
+            width: 100%;
+            word-break: break-all;
+        }
+    }
+
+    &__overlay {
+        display: none;
+
+        @include tablet-sm-below {
+            display: block;
+            position: fixed;
+            inset: 0;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 9;
+        }
+    }
+}
