@@ -120,6 +120,9 @@
             display: block;
             width: 100%;
             text-align: center;
+            background-color: var(--color-bg-element);
+            color: var(--color-text-main);
+            border: rem(1) solid var(--color-text-muted);
         }
     }
 
